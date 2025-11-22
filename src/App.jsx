@@ -21,6 +21,12 @@ const customIcon = L.divIcon({
 const App = () => {
   return (
     <div id="main">
+      <h1>SHORTEST PATH FINDER</h1>
+      <div id="searchbar">
+        <input type="text" id="from" placeholder="type 'from' address" />
+        <input type="text" id="to" placeholder="type 'to' address" />
+        <button>search</button>
+      </div>
       <MapContainer
         center={[17.4065, 78.4772]}
         zoom={13}
@@ -33,10 +39,10 @@ const App = () => {
 
         <Marker position={[17.368, 78.535]} icon={customIcon}>
           <Popup>
-            <h5></h5>
+            <h5>i am a popup</h5>
           </Popup>
         </Marker>
-{/* 
+        {/* 
         {markers.map((marker) => {
           <Marker position={[17.368, 78.535]} icon={customIcon}></Marker>;
         })} */}

@@ -1,7 +1,6 @@
 @import "@fortawesome/fontawesome-free/css/all.min.css";
 @import "leaflet-control-geocoder/dist/Control.Geocoder.css";
 
-
 * {
   margin: 0;
   padding: 0;
@@ -21,3 +20,37 @@ body,
   height: 100vh;
   width: 90%;
 }
+
+h1 {
+color: aliceblue;
+ margin-left: 350px;
+ margin-right: 100px;
+ margin-top: 0%;
+}
+
+button {
+  padding: 5px;
+  margin: 2px;
+  color: black;
+  width: 60px;
+  margin-bottom: 20px;
+
+}
+
+#from,
+#to {
+  height: 30px;
+  margin: 2px;
+  width: 200px;
+  padding: 5px;
+  border-radius: 10%;
+  color: rgb(7, 11, 15);
+  background-color: white;
+}
+
+#searchbar{
+  display: flex;
+  flex-direction: column;
+
+}
+
